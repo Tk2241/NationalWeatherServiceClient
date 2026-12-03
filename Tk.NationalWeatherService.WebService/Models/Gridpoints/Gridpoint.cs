@@ -25,4 +25,25 @@ public sealed class Gridpoint : IJsonLdContext, IJsonLdId, IJsonLdType
 
     [JsonExtensionData]
     public required IReadOnlyDictionary<string, JsonElement> AdditionalProperties { get; init; }
+
+    /// <summary>
+    /// Gets the data layer for a forecast property.
+    /// </summary>
+    /// <param name="propertyName">The name of the property to get.</param>
+    /// <returns><see cref="GridpointQuantitativeValueLayer"/> if found, or null if not found.</returns>
+    /// <exception cref="JsonException">Thrown if property value is not a valid object.</exception>
+    public GridpointQuantitativeValueLayer? GetDataLayerForProperty(string propertyName)
+    {
+        if (!AdditionalProperties.TryGetValue(propertyName, out JsonElement element))
+        {
+            return null;
+        }
+
+        if (element.ValueKind != JsonValueKind.Object)
+        {
+            throw new JsonException($"{propertyName} value must be an object.");
+        }
+
+        return element.Deserialize(NationalWeatherServiceJsonSerializerContext.Default.GridpointQuantitativeValueLayer);
+    }
 }

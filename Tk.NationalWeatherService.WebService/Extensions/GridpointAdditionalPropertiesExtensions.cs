@@ -64,26 +64,5 @@ public static class GridpointAdditionalPropertiesExtensions
         public GridpointQuantitativeValueLayer? LowVisibilityOccurrenceRiskIndex => gridpoint.GetDataLayerForProperty("lowVisibilityOccurrenceRiskIndex");
         public GridpointQuantitativeValueLayer? Stability => gridpoint.GetDataLayerForProperty("stability");
         public GridpointQuantitativeValueLayer? RedFlagThreatIndex => gridpoint.GetDataLayerForProperty("redFlagThreatIndex");
-
-        /// <summary>
-        /// Gets the data layer for a forecast property.
-        /// </summary>
-        /// <param name="propertyName">The name of the property to get.</param>
-        /// <returns><see cref="GridpointQuantitativeValueLayer"/> if found, or null if not found.</returns>
-        /// <exception cref="JsonException">Thrown if property value is not a valid object.</exception>
-        public GridpointQuantitativeValueLayer? GetDataLayerForProperty(string propertyName)
-        {
-            if (!gridpoint.AdditionalProperties.TryGetValue(propertyName, out JsonElement element))
-            {
-                return null;
-            }
-
-            if (element.ValueKind != JsonValueKind.Object)
-            {
-                throw new JsonException($"{propertyName} value must be an object.");
-            }
-
-            return element.Deserialize(NationalWeatherServiceJsonSerializerContext.Default.GridpointQuantitativeValueLayer);
-        }
     }
 }
