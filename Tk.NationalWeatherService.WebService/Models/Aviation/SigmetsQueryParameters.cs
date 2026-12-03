@@ -1,6 +1,6 @@
 ﻿namespace Tk.NationalWeatherService.WebService.Models.Aviation;
 
-public sealed class SigmetsRequestParameters
+public sealed class SigmetsQueryParameters
 {
     public DateTimeOffset? Start { get; init; }
     public DateTimeOffset? End { get; init; }

@@ -5,8 +5,8 @@ namespace Tk.NationalWeatherService.WebService;
 
 public interface INationalWeatherServiceAlertsClient
 {
-    public Task<NwsHttpResponse<AlertCollectionGeoJson>> GetAlerts(AlertRequestParameters request, CancellationToken token);
-    public Task<NwsHttpResponse<ActiveAlertCollectionGeoJson>> GetActiveAlerts(ActiveAlertRequestParameters request, CancellationToken token);
+    public Task<NwsHttpResponse<AlertCollectionGeoJson>> GetAlerts(AlertQueryParameters request, CancellationToken token);
+    public Task<NwsHttpResponse<ActiveAlertCollectionGeoJson>> GetActiveAlerts(ActiveAlertQueryParameters request, CancellationToken token);
     public Task<NwsHttpResponse<ActiveAlertCount>> GetActiveAlertsCount(CancellationToken token);
     public Task<NwsHttpResponse<ActiveAlertCollectionGeoJson>> GetActiveAlertsForZone(string zoneId, CancellationToken token);
     public Task<NwsHttpResponse<ActiveAlertCollectionGeoJson>> GetActiveAlertsForArea(string areaId, CancellationToken token);

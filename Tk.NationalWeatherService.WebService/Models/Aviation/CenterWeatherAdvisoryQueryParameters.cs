@@ -1,6 +1,6 @@
 ﻿namespace Tk.NationalWeatherService.WebService.Models.Aviation;
 
-public sealed class CenterWeatherAdvisoryRequestParameters
+public sealed class CenterWeatherAdvisoryQueryParameters
 {
     public CenterWeatherServiceUnitIdValues CwsuId { get; init; }
     public DateOnly Date { get; init; }

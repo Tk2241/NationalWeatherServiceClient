@@ -1,6 +1,6 @@
 ﻿namespace Tk.NationalWeatherService.WebService.Models.Alerts;
 
-public closed class AlertRequestParametersBase
+public closed class AlertQueryParametersBase
 {
     public IReadOnlyList<AlertStatus> Status { get; init; } = [];
     public IReadOnlyList<AlertRequestMessageType> MessageType { get; init; } = [];
