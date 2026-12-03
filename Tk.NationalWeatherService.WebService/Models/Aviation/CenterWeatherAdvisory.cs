@@ -1,4 +1,5 @@
 ﻿using System.Text.Json.Serialization;
+using Tk.NationalWeatherService.WebService.Models.JsonLd;
 
 namespace Tk.NationalWeatherService.WebService.Models.Aviation;
 
