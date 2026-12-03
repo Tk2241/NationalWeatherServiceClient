@@ -14,7 +14,7 @@ public sealed class Gridpoint : IJsonLdContext, IJsonLdId, IJsonLdType
     [JsonPropertyName(JsonLdPropertyNames.Type)]
     public required string Type { get; init; }
     public DateTimeOffset UpdateTime { get; init; }
-    public TimeInterval ValidTimes { get; init; }
+    public Iso8601Interval ValidTimes { get; init; }
     public required QuantitativeValue Elevation { get; init; }
     public required Uri ForecastOffice { get; init; }
     public required string GridId { get; init; }

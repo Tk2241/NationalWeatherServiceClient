@@ -2,7 +2,7 @@
 
 public closed class TimeIntervalQuantitativeValueBase<TValue>
 {
-    public TimeInterval ValidTime { get; init; }
+    public Iso8601Interval ValidTime { get; init; }
     public required TValue Value { get; init; }
 }
 

@@ -1,4 +1,4 @@
-﻿namespace Tk.NationalWeatherService.WebService.Models.Gridpoints;
+﻿namespace Tk.NationalWeatherService.WebService.Models;
 
 public readonly struct StartEndTimeInterval
 {

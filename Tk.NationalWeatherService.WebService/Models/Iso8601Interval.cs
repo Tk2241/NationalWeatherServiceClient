@@ -1,9 +1,9 @@
 ﻿using System.Runtime.CompilerServices;
 
-namespace Tk.NationalWeatherService.WebService.Models.Gridpoints;
+namespace Tk.NationalWeatherService.WebService.Models;
 
 [Union]
-public readonly struct TimeInterval : IUnion
+public readonly struct Iso8601Interval : IUnion
 {
     private enum TimeIntervalDiscriminatorValues
     {
@@ -18,19 +18,19 @@ public readonly struct TimeInterval : IUnion
     private readonly DurationEndTimeInterval _durationEndTimeValue;
     private readonly TimeIntervalDiscriminatorValues _discriminator;
 
-    public TimeInterval(StartEndTimeInterval value)
+    public Iso8601Interval(StartEndTimeInterval value)
     {
         _startEndTimeValue = value;
         _discriminator = TimeIntervalDiscriminatorValues.StartEndTime;
     }
 
-    public TimeInterval(StartTimeDurationInterval value)
+    public Iso8601Interval(StartTimeDurationInterval value)
     {
         _startTimeDurationValue = value;
         _discriminator = TimeIntervalDiscriminatorValues.StartTimeDuration;
     }
 
-    public TimeInterval(DurationEndTimeInterval value)
+    public Iso8601Interval(DurationEndTimeInterval value)
     {
         _durationEndTimeValue = value;
         _discriminator = TimeIntervalDiscriminatorValues.DurationEndTime;
