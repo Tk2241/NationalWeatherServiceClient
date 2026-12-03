@@ -1,5 +1,5 @@
 ﻿using System.Text.Json.Serialization;
-using Tk.NationalWeatherService.WebService.Models.Converters;
+using Tk.NationalWeatherService.WebService.Converters;
 
 namespace Tk.NationalWeatherService.WebService.Models.Gridpoints;
 
