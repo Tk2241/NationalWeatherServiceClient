@@ -1,5 +1,4 @@
-﻿using System.Text.Json;
-using Tk.NationalWeatherService.WebService.Models.Gridpoints;
+﻿using Tk.NationalWeatherService.WebService.Models.Gridpoints;
 
 namespace Tk.NationalWeatherService.WebService.Extensions;
 
