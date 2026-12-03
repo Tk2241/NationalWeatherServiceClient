@@ -11,6 +11,6 @@ public sealed class SigmetCollectionGeoJson : FeatureCollection<SigmetGeoJson, G
     {
     }
 
-    [JsonPropertyName("@context")]
+    [JsonPropertyName(JsonLdPropertyNames.Context)]
     public ContextValue Context { get; init; }
 }

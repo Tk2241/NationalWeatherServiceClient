@@ -5,11 +5,11 @@ namespace Tk.NationalWeatherService.WebService.Models.Aviation;
 
 public sealed class Office : IJsonLdContext, IJsonLdType, IJsonLdId
 {
-    [JsonPropertyName("@context")]
+    [JsonPropertyName(JsonLdPropertyNames.Context)]
     public required ContextValue Context { get; init; }
-    [JsonPropertyName("@type")]
+    [JsonPropertyName(JsonLdPropertyNames.Type)]
     public required string Type { get; init; }
-    [JsonPropertyName("@id")]
+    [JsonPropertyName(JsonLdPropertyNames.Id)]
     public required Uri JsonLdId { get; init; }
     public required string Id { get; init; }
     public required string Name { get; init; }

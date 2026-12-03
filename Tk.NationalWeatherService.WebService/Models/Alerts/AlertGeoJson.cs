@@ -11,6 +11,6 @@ public sealed class AlertGeoJson : Feature<GeoJsonGeometry, Alert>, IJsonLdConte
     {
     }
 
-    [JsonPropertyName("@context")]
-    public ContextValue Context { get; set; }
+    [JsonPropertyName(JsonLdPropertyNames.Context)]
+    public ContextValue Context { get; init; }
 }

@@ -11,6 +11,6 @@ public sealed class CenterWeatherAdvisoryCollectionGeoJson : FeatureCollection<C
     {
     }
 
-    [JsonPropertyName("@context")]
+    [JsonPropertyName(JsonLdPropertyNames.Context)]
     public ContextValue Context { get; init; }
 }

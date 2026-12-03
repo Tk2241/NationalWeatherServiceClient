@@ -5,7 +5,7 @@ namespace Tk.NationalWeatherService.WebService.Models.Aviation;
 
 public sealed class OfficeAddress : IJsonLdType
 {
-    [JsonPropertyName("@type")]
+    [JsonPropertyName(JsonLdPropertyNames.Type)]
     public required string Type { get; init; }
     public required string StreetAddress { get; init; }
     public required string AddressLocality { get; init; }

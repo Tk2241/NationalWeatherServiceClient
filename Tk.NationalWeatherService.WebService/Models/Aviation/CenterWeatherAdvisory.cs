@@ -5,7 +5,7 @@ namespace Tk.NationalWeatherService.WebService.Models.Aviation;
 
 public sealed class CenterWeatherAdvisory : IJsonLdContext
 {
-    [JsonPropertyName("@context")]
+    [JsonPropertyName(JsonLdPropertyNames.Context)]
     public ContextValue Context { get; init; }
     public required string Id { get; init; }
     public DateTimeOffset IssueTime { get; init; }

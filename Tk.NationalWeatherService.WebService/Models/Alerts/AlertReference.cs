@@ -8,7 +8,7 @@ public sealed class AlertReference : IJsonLdId
     /// <summary>
     /// An API link to the prior alert.
     /// </summary>
-    [JsonPropertyName("@id")]
+    [JsonPropertyName(JsonLdPropertyNames.Id)]
     public required Uri Id { get; init; }
 
     /// <summary>

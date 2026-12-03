@@ -11,7 +11,7 @@ public sealed class AlertCollectionGeoJson : FeatureCollection<AlertGeoJson, Geo
     {
     }
 
-    [JsonPropertyName("@context")]
+    [JsonPropertyName(JsonLdPropertyNames.Context)]
     public required ContextValue Context { get; init; }
     public required string Title { get; init; }
     public required DateTimeOffset Updated { get; init; }
