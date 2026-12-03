@@ -2,5 +2,5 @@
 
 public sealed class AlertPagination
 {
-    public Uri Next { get; set; }
+    public required Uri Next { get; init; }
 }
