@@ -2,6 +2,7 @@
 using Tk.NationalWeatherService.WebService.Models;
 using Tk.NationalWeatherService.WebService.Models.Alerts;
 using Tk.NationalWeatherService.WebService.Models.Aviation;
+using Tk.NationalWeatherService.WebService.Models.Glossary;
 
 namespace Tk.NationalWeatherService.WebService;
 
@@ -77,6 +78,11 @@ public sealed class NationalWeatherServiceApiClient : INationalWeatherServiceApi
     }
 
     public Task<NwsHttpResponse<Office>> GetCenterWeatherServiceUnitMetadata(CenterWeatherServiceUnitIdValues cwsuId, CancellationToken token)
+    {
+        throw new NotImplementedException();
+    }
+
+    public Task<NwsHttpResponse<GlossaryModel>> GetGlossaryTerms(CancellationToken token)
     {
         throw new NotImplementedException();
     }

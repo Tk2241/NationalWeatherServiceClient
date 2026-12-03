@@ -1,6 +1,7 @@
 ﻿using System.Text.Json.Serialization;
 using Tk.NationalWeatherService.WebService.Models.Alerts;
 using Tk.NationalWeatherService.WebService.Models.Aviation;
+using Tk.NationalWeatherService.WebService.Models.Glossary;
 
 namespace Tk.NationalWeatherService.WebService;
 
@@ -15,4 +16,5 @@ namespace Tk.NationalWeatherService.WebService;
 [JsonSerializable(typeof(CenterWeatherAdvisoryCollectionGeoJson))]
 [JsonSerializable(typeof(SigmetCollectionGeoJson))]
 [JsonSerializable(typeof(SigmetGeoJson))]
+[JsonSerializable(typeof(GlossaryModel))]
 internal partial class NationalWeatherServiceJsonSerializerContext : JsonSerializerContext;
