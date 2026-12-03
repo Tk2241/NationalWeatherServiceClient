@@ -30,5 +30,4 @@ public sealed class Office : IJsonLdContext, IJsonLdType, IJsonLdId
         get => JsonLdId;
         init => JsonLdId = value;
     }
-
 }
