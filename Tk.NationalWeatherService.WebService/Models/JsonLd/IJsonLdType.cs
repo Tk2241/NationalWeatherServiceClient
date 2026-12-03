@@ -2,5 +2,5 @@
 
 public interface IJsonLdType
 {
-    public string Type { get; }
+    public string Type { get; init; }
 }

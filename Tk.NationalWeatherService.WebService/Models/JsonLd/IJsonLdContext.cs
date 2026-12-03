@@ -2,5 +2,5 @@
 
 public interface IJsonLdContext
 {
-    public ContextValue Context { get; }
+    public ContextValue Context { get; init; }
 }

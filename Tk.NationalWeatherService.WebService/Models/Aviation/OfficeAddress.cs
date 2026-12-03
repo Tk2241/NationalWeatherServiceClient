@@ -1,8 +1,9 @@
 ﻿using System.Text.Json.Serialization;
+using Tk.NationalWeatherService.WebService.Models.JsonLd;
 
 namespace Tk.NationalWeatherService.WebService.Models.Aviation;
 
-public sealed class OfficeAddress
+public sealed class OfficeAddress : IJsonLdType
 {
     [JsonPropertyName("@type")]
     public required string Type { get; init; }

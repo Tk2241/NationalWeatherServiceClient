@@ -3,11 +3,11 @@ using Tk.NationalWeatherService.WebService.Models.JsonLd;
 
 namespace Tk.NationalWeatherService.WebService.Models.Aviation;
 
-public sealed class CenterWeatherAdvisory
+public sealed class CenterWeatherAdvisory : IJsonLdContext
 {
     [JsonPropertyName("@context")]
     public ContextValue Context { get; init; }
-    public required Uri Id { get; init; }
+    public required string Id { get; init; }
     public DateTimeOffset IssueTime { get; init; }
     public CenterWeatherServiceUnitIdValues Cwsu { get; init; }
     public int Sequence { get; init; }

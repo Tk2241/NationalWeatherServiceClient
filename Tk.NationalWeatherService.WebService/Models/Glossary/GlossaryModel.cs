@@ -3,7 +3,7 @@ using Tk.NationalWeatherService.WebService.Models.JsonLd;
 
 namespace Tk.NationalWeatherService.WebService.Models.Glossary;
 
-public sealed class GlossaryModel
+public sealed class GlossaryModel : IJsonLdContext
 {
     [JsonPropertyName("@context")]
     public ContextValue Context { get; init; }

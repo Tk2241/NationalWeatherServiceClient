@@ -2,5 +2,5 @@
 
 public interface IJsonLdId
 {
-    public Uri Id { get; }
+    public Uri Id { get; init; }
 }

@@ -3,14 +3,14 @@ using Tk.NationalWeatherService.WebService.Models.JsonLd;
 
 namespace Tk.NationalWeatherService.WebService.Models.Aviation;
 
-public sealed class Office
+public sealed class Office : IJsonLdContext, IJsonLdType, IJsonLdId
 {
     [JsonPropertyName("@context")]
     public required ContextValue Context { get; init; }
     [JsonPropertyName("@type")]
     public required string Type { get; init; }
     [JsonPropertyName("@id")]
-    public required Uri LdId { get; init; }
+    public required Uri JsonLdId { get; init; }
     public required string Id { get; init; }
     public required string Name { get; init; }
     public required OfficeAddress Address { get; init; }
@@ -24,4 +24,11 @@ public sealed class Office
     public required IReadOnlyList<Uri> ResponsibleForecastZones { get; init; }
     public required IReadOnlyList<Uri> ResponsibleFireZones { get; init; }
     public required IReadOnlyList<Uri> ApprovedObservationStations { get; init; }
+
+    Uri IJsonLdId.Id
+    {
+        get => JsonLdId;
+        init => JsonLdId = value;
+    }
+
 }
