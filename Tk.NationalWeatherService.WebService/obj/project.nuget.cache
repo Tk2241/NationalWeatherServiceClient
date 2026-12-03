@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "y5nGi6aISrg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\tyler\\source\\repos\\Tk.NationalWeatherService.WebService\\Tk.NationalWeatherService.WebService\\Tk.NationalWeatherService.WebService.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tyler\\.nuget\\packages\\tk.geojson.rfc7946\\1.0.1\\tk.geojson.rfc7946.1.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
