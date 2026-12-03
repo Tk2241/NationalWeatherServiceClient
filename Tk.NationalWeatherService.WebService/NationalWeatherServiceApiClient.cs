@@ -40,7 +40,7 @@ public sealed partial class NationalWeatherServiceApiClient : INationalWeatherSe
         {
             if (response.Content.Headers.ContentType?.MediaType == MediaTypeNames.Application.ProblemJson)
             {
-                NwsProblemDetails? problemDetails = await response.Content.ReadFromJsonAsync<NwsProblemDetails>(_context.NwsProblemDetails, token);
+                NwsProblemDetails? problemDetails = await response.Content.ReadFromJsonAsync(_context.NwsProblemDetails, token);
                 return new NwsHttpResponse<TResponse>(problemDetails!, response.Headers);
             }
 
