@@ -1,0 +1,15 @@
+﻿using System.Text.Json.Serialization;
+using Tk.GeoJson.Rfc7946;
+using Tk.GeoJson.Rfc7946.Features;
+
+namespace Tk.NationalWeatherService.WebService.Models.Aviation;
+
+public sealed class CenterWeatherAdvisoryCollectionGeoJson : FeatureCollection<CenterWeatherAdvisoryGeoJson, NwsGeometries, CenterWeatherAdvisory>
+{
+    public CenterWeatherAdvisoryCollectionGeoJson(IList<CenterWeatherAdvisoryGeoJson> features, BoundingBox? bbox = null) : base(features, bbox)
+    {
+    }
+
+    [JsonPropertyName("@context")]
+    public ContextValue Context { get; init; }
+}

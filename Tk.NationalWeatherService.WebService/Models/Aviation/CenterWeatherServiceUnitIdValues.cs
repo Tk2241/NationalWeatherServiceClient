@@ -1,5 +1,8 @@
-﻿namespace Tk.NationalWeatherService.WebService.Models.Aviation;
+﻿using System.Text.Json.Serialization;
 
+namespace Tk.NationalWeatherService.WebService.Models.Aviation;
+
+[JsonConverter(typeof(JsonStringEnumConverter<CenterWeatherServiceUnitIdValues>))]
 public enum CenterWeatherServiceUnitIdValues
 {
     ZAB,

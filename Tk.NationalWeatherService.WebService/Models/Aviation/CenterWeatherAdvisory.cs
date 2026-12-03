@@ -1,0 +1,17 @@
+﻿using System.Text.Json.Serialization;
+
+namespace Tk.NationalWeatherService.WebService.Models.Aviation;
+
+public sealed class CenterWeatherAdvisory
+{
+    [JsonPropertyName("@context")]
+    public ContextValue Context { get; init; }
+    public required Uri Id { get; init; }
+    public DateTimeOffset IssueTime { get; init; }
+    public CenterWeatherServiceUnitIdValues Cwsu { get; init; }
+    public int Sequence { get; init; }
+    public DateTimeOffset Start { get; init; }
+    public DateTimeOffset End { get; init; }
+    public required string ObservedProperty { get; init; }
+    public required string Text { get; init; }
+}
