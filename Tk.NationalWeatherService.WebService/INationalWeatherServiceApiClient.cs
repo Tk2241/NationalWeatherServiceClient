@@ -1,3 +1,7 @@
 ﻿namespace Tk.NationalWeatherService.WebService;
 
-public interface INationalWeatherServiceApiClient : INationalWeatherServiceAlertsClient, INationalWeatherServiceAviationClient, INationalWeatherServiceGlossaryClient;
+public interface INationalWeatherServiceApiClient : 
+    INationalWeatherServiceAlertsClient, 
+    INationalWeatherServiceAviationClient, 
+    INationalWeatherServiceGlossaryClient,
+    INationalWeatherServiceGridpointClient;
