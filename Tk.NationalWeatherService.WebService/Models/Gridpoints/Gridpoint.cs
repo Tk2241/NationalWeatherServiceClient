@@ -30,7 +30,7 @@ public sealed class Gridpoint : IJsonLdContext, IJsonLdId, IJsonLdType
     /// Gets the data layer for a forecast property.
     /// </summary>
     /// <param name="propertyName">The name of the property to get.</param>
-    /// <returns><see cref="GridpointQuantitativeValueLayer"/> if found, or null if not found.</returns>
+    /// <returns><see cref="GridpointQuantitativeValueLayer"/> if found, or <see langword="null"/> if not found.</returns>
     /// <exception cref="JsonException">Thrown if property value is not a valid object.</exception>
     public GridpointQuantitativeValueLayer? GetDataLayerForProperty(string propertyName)
     {

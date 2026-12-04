@@ -1,7 +1,10 @@
 ﻿using System.Runtime.CompilerServices;
+using System.Text.Json.Serialization;
+using Tk.NationalWeatherService.WebService.Converters;
 
 namespace Tk.NationalWeatherService.WebService.Models;
 
+[JsonUnion(TypeClassifier = typeof(IntervalTypeClassifierFactory))]
 [Union]
 public readonly struct Iso8601Interval : IUnion
 {
