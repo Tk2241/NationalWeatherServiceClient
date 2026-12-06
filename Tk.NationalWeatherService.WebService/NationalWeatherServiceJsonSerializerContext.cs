@@ -22,4 +22,4 @@ namespace Tk.NationalWeatherService.WebService;
 [JsonSerializable(typeof(GlossaryModel))]
 [JsonSerializable(typeof(GridpointGeoJson))]
 [JsonSerializable(typeof(GridpointQuantitativeValueLayer))]
-internal partial class NationalWeatherServiceJsonSerializerContext : JsonSerializerContext;
+public sealed partial class NationalWeatherServiceJsonSerializerContext : JsonSerializerContext;
