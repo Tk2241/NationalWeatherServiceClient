@@ -5,7 +5,7 @@ using Tk.NationalWeatherService.WebService.Models.JsonLd;
 
 namespace Tk.NationalWeatherService.WebService.Models.Aviation;
 
-public sealed class SigmetCollectionGeoJson : FeatureCollection<SigmetGeoJson, GeoJsonGeometry, Sigmet>, IJsonLdContext
+public sealed class SigmetCollectionGeoJson : GeoJsonFeatureCollection<SigmetGeoJson, GeoJsonGeometry, Sigmet>, IJsonLdContext
 {
     public SigmetCollectionGeoJson(IList<SigmetGeoJson> features, BoundingBox? bbox = null) : base(features, bbox)
     {

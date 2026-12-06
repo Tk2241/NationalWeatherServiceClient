@@ -7,11 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Tk.GeoJson.Rfc7946" Version="1.0.1" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="Converters\" />
+    <PackageReference Include="Tk.GeoJson.Rfc7946" Version="1.0.0" />
   </ItemGroup>
 
 </Project>

@@ -5,7 +5,7 @@ using Tk.NationalWeatherService.WebService.Models;
 
 namespace Tk.NationalWeatherService.WebService.Converters;
 
-internal sealed partial class IntervalTypeClassifierFactory : JsonTypeClassifierFactory<Iso8601Interval>
+public sealed partial class IntervalTypeClassifierFactory : JsonTypeClassifierFactory<Iso8601Interval>
 {
     public override JsonTypeClassifier CreateJsonClassifier(JsonTypeClassifierContext context, JsonSerializerOptions options)
     {

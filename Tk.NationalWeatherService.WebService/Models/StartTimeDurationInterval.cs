@@ -1,4 +1,6 @@
-﻿namespace Tk.NationalWeatherService.WebService.Models;
+﻿using System.Xml;
+
+namespace Tk.NationalWeatherService.WebService.Models;
 
 public readonly struct StartTimeDurationInterval
 {
@@ -10,4 +12,10 @@ public readonly struct StartTimeDurationInterval
 
     public DateTimeOffset StartTime { get; }
     public TimeSpan Duration { get; }
+
+    public override string ToString()
+    {
+        string duration = XmlConvert.ToString(Duration);
+        return $"{StartTime:O}/{Duration}";
+    }
 }

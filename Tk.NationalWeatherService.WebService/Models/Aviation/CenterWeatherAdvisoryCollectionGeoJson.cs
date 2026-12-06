@@ -5,7 +5,7 @@ using Tk.NationalWeatherService.WebService.Models.JsonLd;
 
 namespace Tk.NationalWeatherService.WebService.Models.Aviation;
 
-public sealed class CenterWeatherAdvisoryCollectionGeoJson : FeatureCollection<CenterWeatherAdvisoryGeoJson, GeoJsonGeometry, CenterWeatherAdvisory>, IJsonLdContext
+public sealed class CenterWeatherAdvisoryCollectionGeoJson : GeoJsonFeatureCollection<CenterWeatherAdvisoryGeoJson, GeoJsonGeometry, CenterWeatherAdvisory>, IJsonLdContext
 {
     public CenterWeatherAdvisoryCollectionGeoJson(IList<CenterWeatherAdvisoryGeoJson> features, BoundingBox? bbox = null) : base(features, bbox)
     {

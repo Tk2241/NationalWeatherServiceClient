@@ -5,7 +5,7 @@ using Tk.NationalWeatherService.WebService.Models.JsonLd;
 
 namespace Tk.NationalWeatherService.WebService.Models.Alerts;
 
-public sealed class AlertCollectionGeoJson : FeatureCollection<AlertGeoJson, GeoJsonGeometry, Alert>, IJsonLdContext
+public sealed class AlertCollectionGeoJson : GeoJsonFeatureCollection<AlertGeoJson, GeoJsonGeometry, Alert>, IJsonLdContext
 {
     public AlertCollectionGeoJson(IList<AlertGeoJson> features, BoundingBox? bbox = null) : base(features, bbox)
     {

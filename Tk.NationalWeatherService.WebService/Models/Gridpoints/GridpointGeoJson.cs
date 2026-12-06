@@ -5,7 +5,7 @@ using Tk.NationalWeatherService.WebService.Models.JsonLd;
 
 namespace Tk.NationalWeatherService.WebService.Models.Gridpoints;
 
-public sealed class GridpointGeoJson : Feature<GeoJsonGeometry, Gridpoint>, IJsonLdContext
+public sealed class GridpointGeoJson : GeoJsonFeature<GeoJsonGeometry, Gridpoint>, IJsonLdContext
 {
     public GridpointGeoJson(GeoJsonGeometry geometry, Gridpoint properties, FeatureIdentifier? id = null, BoundingBox? bbox = null) : base(geometry, properties, id, bbox)
     {
