@@ -8,7 +8,7 @@ public readonly union NwsHttpResponseBody<TSuccess>(TSuccess, NwsProblemDetails)
 /// <summary>
 /// A model that provides the http response content returned by the National Weather Service.
 /// </summary>
-/// <typeparam name="TSuccessResponse"></typeparam>
+/// <typeparam name="TSuccessResponse">The type used for the response body when successful.</typeparam>
 public sealed class NwsHttpResponse<TSuccessResponse>
 {
     internal NwsHttpResponse(NwsHttpResponseBody<TSuccessResponse> body, HttpResponseHeaders headers)
