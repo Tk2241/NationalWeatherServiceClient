@@ -6,7 +6,7 @@ namespace Tk.NationalWeatherService.WebService.Models;
 public readonly union NwsHttpResponseBody<TSuccess>(TSuccess, NwsProblemDetails);
 
 /// <summary>
-/// A model that provides the http response content returned by the National Weather Service.
+/// A model that provides the http response content returned by the National Weather Service api.
 /// </summary>
 /// <typeparam name="TSuccessResponse">The type used for the response body when successful.</typeparam>
 public sealed class NwsHttpResponse<TSuccessResponse>
