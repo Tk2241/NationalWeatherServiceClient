@@ -2,6 +2,7 @@
 
 namespace Tk.NationalWeatherService.WebService.Models;
 
+///<summary>A union type representing the response body. Can be either <typeparamref name="TSuccess"/> or <see cref="NwsProblemDetails"/>.</summary>
 public readonly union NwsHttpResponseBody<TSuccess>(TSuccess, NwsProblemDetails);
 
 /// <summary>
