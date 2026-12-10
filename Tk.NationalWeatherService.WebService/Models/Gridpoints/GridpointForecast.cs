@@ -19,3 +19,4 @@ public closed class GridpointForecast<TPeriod> : IJsonLdContext
 }
 
 public sealed class Gridpoint12hForecast : GridpointForecast<Gridpoint12hForecastPeriod>;
+public sealed class GridpointHourlyForecast : GridpointForecast<GridpointHourlyForecastPeriod>;
