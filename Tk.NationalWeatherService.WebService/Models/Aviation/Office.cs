@@ -10,8 +10,9 @@ public sealed class Office : IJsonLdContext, IJsonLdType, IJsonLdId
     [JsonPropertyName(JsonLdPropertyNames.Type)]
     public required string Type { get; init; }
     [JsonPropertyName(JsonLdPropertyNames.Id)]
-    public required Uri JsonLdId { get; init; }
-    public required string Id { get; init; }
+    public required Uri Id { get; init; }
+    [JsonPropertyName("id")]
+    public required string Identifier { get; init; }
     public required string Name { get; init; }
     public required OfficeAddress Address { get; init; }
     public required string Telephone { get; init; }
@@ -24,10 +25,4 @@ public sealed class Office : IJsonLdContext, IJsonLdType, IJsonLdId
     public required IReadOnlyList<Uri> ResponsibleForecastZones { get; init; }
     public required IReadOnlyList<Uri> ResponsibleFireZones { get; init; }
     public required IReadOnlyList<Uri> ApprovedObservationStations { get; init; }
-
-    Uri IJsonLdId.Id
-    {
-        get => JsonLdId;
-        init => JsonLdId = value;
-    }
 }
