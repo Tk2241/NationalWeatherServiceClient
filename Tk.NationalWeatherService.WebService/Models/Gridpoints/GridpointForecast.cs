@@ -3,7 +3,8 @@ using Tk.NationalWeatherService.WebService.Models.JsonLd;
 
 namespace Tk.NationalWeatherService.WebService.Models.Gridpoints;
 
-public sealed class Gridpoint12hForecast : IJsonLdContext
+public closed class GridpointForecast<TPeriod> : IJsonLdContext
+    where TPeriod : ForecastPeriod
 {
     [JsonPropertyName(JsonLdPropertyNames.Context)]
     public ContextValue Context { get; init; }
@@ -14,5 +15,7 @@ public sealed class Gridpoint12hForecast : IJsonLdContext
     public DateTimeOffset UpdateTime { get; init; }
     public Iso8601Interval ValidTimes { get; init; }
     public required QuantitativeValue Elevation { get; init; }
-    public required IReadOnlyList<Gridpoint12hForecastPeriod> Periods { get; init; }
+    public required IReadOnlyList<TPeriod> Periods { get; init; }
 }
+
+public sealed class Gridpoint12hForecast : GridpointForecast<Gridpoint12hForecastPeriod>;
