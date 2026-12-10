@@ -44,6 +44,6 @@ public sealed class Gridpoint : IJsonLdContext, IJsonLdId, IJsonLdType
             throw new JsonException($"{propertyName} value must be an object.");
         }
 
-        return element.Deserialize(NationalWeatherServiceJsonSerializerContext.Default.GridpointQuantitativeValueLayer);
+        return element.Deserialize(NwsJsonSerializerContext.Default.GridpointQuantitativeValueLayer);
     }
 }

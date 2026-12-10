@@ -3,7 +3,7 @@ using Tk.NationalWeatherService.WebService.Models.Glossary;
 
 namespace Tk.NationalWeatherService.WebService;
 
-public interface INationalWeatherServiceGlossaryClient
+public interface INwsGlossaryClient
 {
     public Task<NwsHttpResponse<GlossaryModel>> GetGlossaryTerms(CancellationToken token);
 }

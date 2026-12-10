@@ -7,12 +7,12 @@ using Tk.NationalWeatherService.WebService.Models.Glossary;
 
 namespace Tk.NationalWeatherService.WebService;
 
-public sealed partial class NationalWeatherServiceApiClient : INationalWeatherServiceApiClient
+public sealed partial class NwsApiClient : INwsApiClient
 {
     private readonly HttpClient _httpClient;
-    private readonly NationalWeatherServiceJsonSerializerContext _context;
+    private readonly NwsJsonSerializerContext _context;
 
-    public NationalWeatherServiceApiClient(IReadOnlyList<ProductInfoHeaderValue> userAgent)
+    public NwsApiClient(IReadOnlyList<ProductInfoHeaderValue> userAgent)
         : this(new HttpClient())
     {
         foreach (ProductInfoHeaderValue productInfo in userAgent)
@@ -21,11 +21,11 @@ public sealed partial class NationalWeatherServiceApiClient : INationalWeatherSe
         }
     }
 
-    public NationalWeatherServiceApiClient(HttpClient httpClient)
+    public NwsApiClient(HttpClient httpClient)
     {
         httpClient.BaseAddress = new Uri("https://api.weather.gov");
         _httpClient = httpClient;
-        _context = NationalWeatherServiceJsonSerializerContext.Default;
+        _context = NwsJsonSerializerContext.Default;
     }
 
 

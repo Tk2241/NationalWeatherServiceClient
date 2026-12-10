@@ -3,7 +3,7 @@ using Tk.NationalWeatherService.WebService.Models.Alerts;
 
 namespace Tk.NationalWeatherService.WebService;
 
-public sealed partial class NationalWeatherServiceApiClient
+public sealed partial class NwsApiClient
 {
     public Task<NwsHttpResponse<ActiveAlertCollectionGeoJson>> GetActiveAlerts(ActiveAlertQueryParameters request, CancellationToken token)
     {

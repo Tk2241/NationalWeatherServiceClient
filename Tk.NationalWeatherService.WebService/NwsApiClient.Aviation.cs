@@ -3,7 +3,7 @@ using Tk.NationalWeatherService.WebService.Models.Aviation;
 
 namespace Tk.NationalWeatherService.WebService;
 
-public sealed partial class NationalWeatherServiceApiClient
+public sealed partial class NwsApiClient
 {
     public Task<NwsHttpResponse<CenterWeatherAdvisoryCollectionGeoJson>> GetCenterWeatherAdvisoriesFromCwsu(CenterWeatherServiceUnitIdValues cwsuId, CancellationToken token)
     {
