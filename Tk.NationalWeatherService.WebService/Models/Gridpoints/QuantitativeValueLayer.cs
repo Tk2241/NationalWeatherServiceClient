@@ -1,4 +1,4 @@
-﻿namespace Tk.NationalWeatherService.WebService.Models;
+﻿namespace Tk.NationalWeatherService.WebService.Models.Gridpoints;
 
 public class QuantitativeValueLayer<TQuantitativeValue>
 {

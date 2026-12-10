@@ -5,5 +5,5 @@ namespace Tk.NationalWeatherService.WebService;
 
 public interface INwsGlossaryClient
 {
-    public Task<NwsHttpResponse<GlossaryModel>> GetGlossaryTerms(CancellationToken token);
+    public Task<NwsHttpResponse<GlossaryModel>> GetGlossaryTerms(CancellationToken token = default);
 }

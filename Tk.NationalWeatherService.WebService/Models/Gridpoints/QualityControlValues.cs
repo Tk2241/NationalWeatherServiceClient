@@ -1,6 +1,6 @@
 ﻿using System.Text.Json.Serialization;
 
-namespace Tk.NationalWeatherService.WebService.Models;
+namespace Tk.NationalWeatherService.WebService.Models.Gridpoints;
 
 [JsonConverter(typeof(JsonStringEnumConverter<QualityControlValues>))]
 public enum QualityControlValues
