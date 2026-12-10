@@ -15,6 +15,6 @@ public sealed class AlertCollectionGeoJson : GeoJsonFeatureCollection<AlertGeoJs
     public required ContextValue Context { get; init; }
     public required string Title { get; init; }
     public required DateTimeOffset Updated { get; init; }
-    public required AlertPagination Pagination { get; init; }
+    public required Pagination Pagination { get; init; }
 }
 
