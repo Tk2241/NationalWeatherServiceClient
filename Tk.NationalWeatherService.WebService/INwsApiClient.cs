@@ -5,4 +5,10 @@ public interface INwsApiClient :
     INwsAviationClient, 
     INwsGlossaryClient,
     INwsGridpointClient,
-    INwsStationsClient;
+    INwsStationsClient,
+    INwsOfficesClient,
+    INwsPointsClient,
+    INwsRadarClient,
+    INwsRadioClient,
+    INwsProductsClient,
+    INwsZonesClient;
